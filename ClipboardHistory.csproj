@@ -9,5 +9,22 @@
     <AssemblyName>ClipboardHistory</AssemblyName>
     <RootNamespace>ClipboardHistory</RootNamespace>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <!-- Assembly / package metadata -->
+  <PropertyGroup>
+    <Version>2.0.0</Version>
+    <Product>Clipboard History</Product>
+    <Title>Clipboard History</Title>
+    <Description>A lightweight Windows tray app that keeps a searchable history of your clipboard (text and images) with favorites, a global-hotkey quick popup and privacy controls.</Description>
+    <Authors>SAGEKRAVE</Authors>
+    <Company>SAGEKRAVE</Company>
+    <Copyright>Copyright (c) 2026 SAGEKRAVE</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/SAGEKRAVE/ClipboardHistory</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/SAGEKRAVE/ClipboardHistory</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>clipboard;clipboard-history;wpf;windows;dotnet;tray</PackageTags>
   </PropertyGroup>
 </Project>
