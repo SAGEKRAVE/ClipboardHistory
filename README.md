@@ -5,9 +5,8 @@
 **Never lose something you copied again.**
 A lightweight Windows tray app that keeps a searchable history of your clipboard: text and images, with favorites, a global-hotkey quick popup and privacy controls.
 
-[![Build](https://github.com/SAGEKRAVE/ClipboardHistory/actions/workflows/build.yml/badge.svg)](https://github.com/SAGEKRAVE/ClipboardHistory/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/SAGEKRAVE/ClipboardHistory?label=release)](https://github.com/SAGEKRAVE/ClipboardHistory/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/SAGEKRAVE/ClipboardHistory/total)](https://github.com/SAGEKRAVE/ClipboardHistory/releases)
+[![Download](https://img.shields.io/badge/download-latest%20release-2ea44f?logo=github)](https://github.com/SAGEKRAVE/ClipboardHistory/releases/latest)
+![Version](https://img.shields.io/badge/version-2.0.0-blue)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?logo=windows&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
